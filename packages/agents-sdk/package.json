@@ -21,7 +21,7 @@
   "dependencies": {
     "@inkeep/agents-core": "workspace:^",
     "@yarnpkg/lockfile": "^1.1.0",
-    "esbuild": "^0.25.10",
+    "esbuild": "^0.27.2",
     "js-yaml": "^4.1.0",
     "nanoid": "^5.1.5",
     "typescript": "^5.3.3",
